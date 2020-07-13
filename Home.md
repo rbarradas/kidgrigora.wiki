@@ -3,7 +3,7 @@
 The main page for the 
 ## KidGrígora Autonomous Car
 
-<div style="text-align:center"><img src="https://github.com/E-robotics/Bots4Makers/raw/master/wiki/images/robot.png" width="250"></div>
+<div style="text-align:center"><img src="https://github.com/rbarradas/kidgrigora/blob/master/wiki/images/robot.png" width="250"></div>
 
 ## Introduction
 
