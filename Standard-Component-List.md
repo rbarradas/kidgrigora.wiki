@@ -1,7 +1,7 @@
 
 This is a detailed list of all the parts and electronic components present in Bots4Makers Autonomous Car kit
 
-<div style="text-align:center"><img src="https://github.com/rbarradas/kidgrigora/raw/master/wiki/images/001_1.jpg" width="800"></div>
+<div style="text-align:center"><img src="https://github.com/rbarradas/kidgrigora/blob/master/wiki/images/001_1.jpg" width="800"></div>
 
 ## Electronic Components and parts
    1x Arduino Nano  
@@ -34,7 +34,7 @@ This is a detailed list of all the parts and electronic components present in Bo
 
 ## Screws
 
-<div style="text-align:center"><img src="https://github.com/rbarradas/kidgrigora/raw/wiki/images/assembly/001_3.png" width="800"></div>
+<div style="text-align:center"><img src="https://github.com/rbarradas/kidgrigora/blob/master/wiki/images/001_3.png" width="800"></div>
 
    2x &nbsp;&nbsp;M3 20mm Screws  
    10x M3 10mm Screws  
