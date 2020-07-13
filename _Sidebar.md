@@ -1,4 +1,8 @@
 1. [Home](https://github.com/E-robotics/Bots4Makers/wiki)  
+1. [Project Genesis](https://github.com/E-robotics/Bots4Makers/wiki)  
+1. [First Prototypes](https://github.com/E-robotics/Bots4Makers/wiki)  
+1. [Version history](https://github.com/E-robotics/Bots4Makers/wiki)  
+1. [KigGrígora II]
 2. [Standard Component List](https://github.com/rbarradas/kidgrigora/wiki/Standard-Component-List)  
 3. [Assembly instructions](https://github.com/rbarradas/kidgrigora/wiki/Assembly-instructions)  
    3.1 [Part I](https://github.com/rbarradas/kidgrigora/wiki/Assembly-Instructions-(Part-I))   
